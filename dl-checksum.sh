@@ -21,4 +21,4 @@ dlver () {
     dl $ver linux-arm64-musl
 }
 
-dlver ${1:-1.11.2}
+dlver ${1:-1.17.0}
