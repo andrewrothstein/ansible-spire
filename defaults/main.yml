@@ -1,6 +1,6 @@
 ---
 # defaults file for spire
-spire_ver: 1.11.2
+spire_ver: 1.17.0
 
 spire_arch_map:
   x86_64: amd64
@@ -167,3 +167,173 @@ spire_checksums:
     linux-amd64-musl: sha256:ac53853d478175f15cec8a3757d71638d0821126c0d69583ed4141399e01c49f
     # https://github.com/spiffe/spire/releases/download/v1.11.2/spire-1.11.2-linux-arm64-musl_sha256sum.txt
     linux-arm64-musl: sha256:256a8c027eb028c40d27b8d9620763923537102178b3abf698ea12882856cca4
+  '1.11.3':
+    # https://github.com/spiffe/spire/releases/download/v1.11.3/spire-1.11.3-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:e29cb1e7b80a1a404c92141b8d363470523fde000be2dc29c509a0f184bc73d2
+    # https://github.com/spiffe/spire/releases/download/v1.11.3/spire-1.11.3-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:5ac7a724e4cfa1f264025fbd064c87b49f5245ac6dc346df2ac542bd18f5f83f
+  '1.12.0':
+    # https://github.com/spiffe/spire/releases/download/v1.12.0/spire-1.12.0-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:9a4aec01324179c914be876b2b4607bb1eda7e175b7c02579a5d474a30239509
+    # https://github.com/spiffe/spire/releases/download/v1.12.0/spire-1.12.0-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:f785de11b9093e40469f7b0e574eb8b5d8b7c6a91c249c815a6342321da0cde0
+  '1.12.1':
+    # https://github.com/spiffe/spire/releases/download/v1.12.1/spire-1.12.1-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:95b7afa09ec9f6bc9c8e97e03b61953335077c61be6f6c1b0f3ce779538cbbf2
+    # https://github.com/spiffe/spire/releases/download/v1.12.1/spire-1.12.1-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:c85ea52f3cfced887a84647fe00589997b6797c073fe5873be38504b7a2d1803
+  '1.12.2':
+    # https://github.com/spiffe/spire/releases/download/v1.12.2/spire-1.12.2-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:670d5c15154f138813ca4c310defa764a29bf90b9592fed7112fd7ea98628e20
+    # https://github.com/spiffe/spire/releases/download/v1.12.2/spire-1.12.2-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:020260ae48f81dffa428095e2e2988b0b15a833ed6ed0194b194c479883ed78b
+  '1.12.3':
+    # https://github.com/spiffe/spire/releases/download/v1.12.3/spire-1.12.3-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:21a3811400fafdd6a083e9f6dd0f89e31cc1737249d7c26081ef445dc933f380
+    # https://github.com/spiffe/spire/releases/download/v1.12.3/spire-1.12.3-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:79066f2a19ccb29a213cb2dd8c2326d328eb0d12eb80e4cd8a891dcdcc6434a7
+  '1.12.4':
+    # https://github.com/spiffe/spire/releases/download/v1.12.4/spire-1.12.4-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:fb1f04c7dd82422e1d8cc55e2dedff65eda3d1f1fb40a787c5b1b6309d46436f
+    # https://github.com/spiffe/spire/releases/download/v1.12.4/spire-1.12.4-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:f42725fdd3fe738eefc99df5a97c4dd5375224efd8bd4dd2f891c90229499fc1
+  '1.12.5':
+    # https://github.com/spiffe/spire/releases/download/v1.12.5/spire-1.12.5-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:82ba525d085fbc1cef1c28f653bc358365e29bda34535ab34e0ea86d01eeb26a
+    # https://github.com/spiffe/spire/releases/download/v1.12.5/spire-1.12.5-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:6ac02b0ec52baa8c72c7d4abb29e34895b5d342d8f73edefafcc7881e9d05a54
+  '1.12.6':
+    # https://github.com/spiffe/spire/releases/download/v1.12.6/spire-1.12.6-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:b1919bf6917f7ae74212d8008dcfe92b0f7238d6cb50efdd15f1a1205aebf538
+    # https://github.com/spiffe/spire/releases/download/v1.12.6/spire-1.12.6-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:d7cf6cd33eb0843f26d0a5e78d5ed9590ab600a230ca9a74045156a33a1fb162
+  '1.13.0':
+    # https://github.com/spiffe/spire/releases/download/v1.13.0/spire-1.13.0-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:940a6d773cad40fe93bafd19b79f2189dbe5d8fd2ca28f2283444d37d7940329
+    # https://github.com/spiffe/spire/releases/download/v1.13.0/spire-1.13.0-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:902f204091779c1ada3d0472586d63adcb5f316e35129bfc908eaf037c08cb7f
+  '1.13.1':
+    # https://github.com/spiffe/spire/releases/download/v1.13.1/spire-1.13.1-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:4bec1750017cd9c875ff7a6f1b674e813bfa4b65b754842387c284ded0170c36
+    # https://github.com/spiffe/spire/releases/download/v1.13.1/spire-1.13.1-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:a42aa2ceada96ecde795ef2bd26b2216a97d9c3c846d21a165ec42e59820422b
+  '1.13.2':
+    # https://github.com/spiffe/spire/releases/download/v1.13.2/spire-1.13.2-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:e361594ba54e45dadd77054bc24a78a335149699691a7ce947956619446abe50
+    # https://github.com/spiffe/spire/releases/download/v1.13.2/spire-1.13.2-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:5f61f00c2098112b53c6af5c24fabd8c356d28f0704146407303a22e93f384c8
+  '1.13.3':
+    # https://github.com/spiffe/spire/releases/download/v1.13.3/spire-1.13.3-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:e96849b655d4eabef7ed8dcb6cb56663660dbe81c6bec339a0e8c9a50658a8d5
+    # https://github.com/spiffe/spire/releases/download/v1.13.3/spire-1.13.3-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:23624ff54f8000e8107d308335ab7a33120b2d3d4de4435443204d15cb7092eb
+  '1.13.4':
+    # https://github.com/spiffe/spire/releases/download/v1.13.4/spire-1.13.4-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:b19a41382c6798caa692c984694709c9498e5c09099eb9d57041549b1fc2dce6
+    # https://github.com/spiffe/spire/releases/download/v1.13.4/spire-1.13.4-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:b4a6294a96cf1f334553854b8950032c6ed98f562c37aeb11cfb29892c003348
+  '1.13.5':
+    # https://github.com/spiffe/spire/releases/download/v1.13.5/spire-1.13.5-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:19e05d8d18ce14bdb094b53c8315dcdb7b2e3be4502eed58cf567316a7429c37
+    # https://github.com/spiffe/spire/releases/download/v1.13.5/spire-1.13.5-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:53f53abac42755f597129e181dcccc0b8bf056e19edf0e42c85ecfb58ce6f7e2
+  '1.13.6':
+    # https://github.com/spiffe/spire/releases/download/v1.13.6/spire-1.13.6-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:9a4181214d3bfa69d73e9d0630c33d9ae101b77a840533b02dbe4c23068b16f1
+    # https://github.com/spiffe/spire/releases/download/v1.13.6/spire-1.13.6-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:1835c0ce089b08d4d0c46a0eea24412b06dfd85be7e1f3e2a4e1e8b7fe468c68
+  '1.14.0':
+    # https://github.com/spiffe/spire/releases/download/v1.14.0/spire-1.14.0-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:dd5238274a6f4c52610b008efe67464f22bf30ac9841ab57d07a7a1087904fac
+    # https://github.com/spiffe/spire/releases/download/v1.14.0/spire-1.14.0-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:06e1d9a5bc435425ee1e86ca9a501679856de45e624eefdcf3d7dd48a6ae6d5a
+  '1.14.1':
+    # https://github.com/spiffe/spire/releases/download/v1.14.1/spire-1.14.1-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:0278af1e083fda58a6dfd09f97d41b5c34b011dca2fd53dc79d0e418996ed0ba
+    # https://github.com/spiffe/spire/releases/download/v1.14.1/spire-1.14.1-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:94ec569b697323b067db05565ff098eb3d8fa217dad40f367c961e239d54858d
+  '1.14.2':
+    # https://github.com/spiffe/spire/releases/download/v1.14.2/spire-1.14.2-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:28edd141ed6a176f8459cc33af52bc38546bdd647dde1c8fcd2f448ca0c108e8
+    # https://github.com/spiffe/spire/releases/download/v1.14.2/spire-1.14.2-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:f6172d5be9b777b53162f6f2cc2a3da8939c2e0e9ad57753fbc4654d284c60ad
+  '1.14.3':
+    # https://github.com/spiffe/spire/releases/download/v1.14.3/spire-1.14.3-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:d4e095415ae45b1f42c379d9cf027b17cb3bbbbc89c65a3d6b736adf59637e1f
+    # https://github.com/spiffe/spire/releases/download/v1.14.3/spire-1.14.3-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:7a9a686f7ecac1a3cd131735541891572801afbba2584864a137fd6c9b27d037
+  '1.14.4':
+    # https://github.com/spiffe/spire/releases/download/v1.14.4/spire-1.14.4-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:4482db434af8a3d2f4c5aeaef8912b21311411a175ce7daeb49ea17b776bcbf5
+    # https://github.com/spiffe/spire/releases/download/v1.14.4/spire-1.14.4-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:05dd598f80b39499fd2b1660ee419cbb2d204290abe9fa0a87256177836ce7f0
+  '1.14.5':
+    # https://github.com/spiffe/spire/releases/download/v1.14.5/spire-1.14.5-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:cacab9ff32b7a24714edcf4328c4ce27bddd38496b443e8750395883c72a3bfb
+    # https://github.com/spiffe/spire/releases/download/v1.14.5/spire-1.14.5-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:0ff0e4c93cfe547bb10497fdd8d656c487f5399026428e2b040b883f61c812b2
+  '1.14.6':
+    # https://github.com/spiffe/spire/releases/download/v1.14.6/spire-1.14.6-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:ddfcb70cd160869a9af2bc533e911f721a7ec4f76ab5b1573ad3658e1607f7dd
+    # https://github.com/spiffe/spire/releases/download/v1.14.6/spire-1.14.6-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:6a27a82895ab2b7f86546a565c7ac107134ac5de06227f3f370297e0e4164953
+  '1.14.7':
+    # https://github.com/spiffe/spire/releases/download/v1.14.7/spire-1.14.7-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:de9402c7cb8e63f61a54bcd9d3d9a0b3e82b116887ce98b5bd03686b8a419552
+    # https://github.com/spiffe/spire/releases/download/v1.14.7/spire-1.14.7-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:0aa005f6d666a115e95f9660599d89368c787dd8dc2b972cfded12664951a276
+  '1.14.8':
+    # https://github.com/spiffe/spire/releases/download/v1.14.8/spire-1.14.8-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:cd00e7fce5db371d43ed1922b75d48d3af4e4bebc081f5356e5360074dc6a82e
+    # https://github.com/spiffe/spire/releases/download/v1.14.8/spire-1.14.8-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:baf326d27ee8adae5653a30823fed7ffc020711e9e10fc82613c569eb240b2a5
+  '1.14.9':
+    # https://github.com/spiffe/spire/releases/download/v1.14.9/spire-1.14.9-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:1b69cb048cb7d7a0b13508da84db4a28c54812ff33718e0fe0bc58e4da088519
+    # https://github.com/spiffe/spire/releases/download/v1.14.9/spire-1.14.9-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:70894c48ebcc3e94593292bd681eb421bb3f271139539aae0e5d3e086381e90f
+  '1.15.0':
+    # https://github.com/spiffe/spire/releases/download/v1.15.0/spire-1.15.0-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:98345cd14e1e0fac1698669209127f0f870d46f6a1add81fed46a042059994ce
+    # https://github.com/spiffe/spire/releases/download/v1.15.0/spire-1.15.0-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:0458feaaaa36e82491446bc62379301fba431ea012c530a55e45919da96b1a74
+  '1.15.1':
+    # https://github.com/spiffe/spire/releases/download/v1.15.1/spire-1.15.1-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:e1b58f9f52f601dc35c3b56bad4c810dfb7faf50c8531bcecdb4f64ae3cc007a
+    # https://github.com/spiffe/spire/releases/download/v1.15.1/spire-1.15.1-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:4f090097d75d0b16c41b0216b3de5563d9d077f0c30f33722a849ae6d4e5267e
+  '1.15.2':
+    # https://github.com/spiffe/spire/releases/download/v1.15.2/spire-1.15.2-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:3874d07ffeb6640bafb9fe6a538de06151f155d5ed2f8e8a51f138d2f51b8105
+    # https://github.com/spiffe/spire/releases/download/v1.15.2/spire-1.15.2-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:92e782b285c50c62cdf37fdfa8917ea68fa57685b3bf99d03db36da4095678fa
+  '1.15.3':
+    # https://github.com/spiffe/spire/releases/download/v1.15.3/spire-1.15.3-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:ca1a4d1155317bdd2afc7f36663828a10410c7c840e54725b90b4064b0a301c7
+    # https://github.com/spiffe/spire/releases/download/v1.15.3/spire-1.15.3-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:a9982b3ca7de489def22265fd4586d8e13091ecb6fddf6adcea9291313b18886
+  '1.15.4':
+    # https://github.com/spiffe/spire/releases/download/v1.15.4/spire-1.15.4-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:d8e3ee9a9d48636249484d91af37566dfc0a9d7e71edcbe7acd49cf18bc3c87c
+    # https://github.com/spiffe/spire/releases/download/v1.15.4/spire-1.15.4-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:81d9b69d662c7813f905805cafd9f2e6d2255639b65c9e1b7297deb2b1df3eb0
+  '1.15.5':
+    # https://github.com/spiffe/spire/releases/download/v1.15.5/spire-1.15.5-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:f0d1740504fc95e49860ea22dcbe878ebbfee4c9bb077c6a586ed66b9c82a62e
+    # https://github.com/spiffe/spire/releases/download/v1.15.5/spire-1.15.5-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:451baba77cba6a0b2cdd3ca8b589589418b88673867d2da7f8dac9099252b372
+  '1.16.0':
+    # https://github.com/spiffe/spire/releases/download/v1.16.0/spire-1.16.0-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:7bcf5e167151a1fc58293768462b44e155ba8784214582aefa6adf18c633d1d5
+    # https://github.com/spiffe/spire/releases/download/v1.16.0/spire-1.16.0-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:ba2804905a27ca72b0478ae790b580ea26233abafac7e480bbaf54152d5c2c5b
+  '1.16.1':
+    # https://github.com/spiffe/spire/releases/download/v1.16.1/spire-1.16.1-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:ee687fa253b43deab0c559390478a3973003ddbf95332eb2a32865ad83263bbd
+    # https://github.com/spiffe/spire/releases/download/v1.16.1/spire-1.16.1-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:b0510ece8986e0100b36939733d09a5af0e18cabd13348f7dfa3d39b1970b92b
+  '1.17.0':
+    # https://github.com/spiffe/spire/releases/download/v1.17.0/spire-1.17.0-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:2ffa4098362be3206c59c6c9a3bea0a04ad16f72f69075e864c1559a3aafa318
+    # https://github.com/spiffe/spire/releases/download/v1.17.0/spire-1.17.0-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:4344a8ebebdcb99f87d23ce2c9cae9461fc3b80671a360ae6c4534eef56cc150
